@@ -1,17 +1,16 @@
 # Project Documentation
 
-## Digital Tachometer with Fault Detection
+This folder contains the technical documentation for the **Digital Tachometer with Fault Detection and Health Analysis** project.
 
-This folder contains the conceptual circuit design,
-system architecture and technical documentation.
+## Documentation Index
 
-## Project Components
-- ESP8266 NodeMCU
-- A3144 Hall Sensor
-- DS18B20 Temperature Sensor
-- MPU6050 Vibration Sensor
+1. [System Architecture](System_Architecture.md)
+2. [Sensor Description](Sensor_Description.md)
+3. [Working Principle](Working_Principle.md)
+4. [Components List](Components_List.md)
+5. [Pin Configuration](Pin_Configuration.md)
+6. [Future Enhancements](Future_Enhancements.md)
 
-## Documentation Status
-Circuit diagrams and hardware validation are pending.
+## Project Status
 
-Note: The proposed design is not yet physically verified.
+The documentation describes the proposed system design and working concept. Physical hardware integration, calibration, and testing are pending.
