@@ -85,6 +85,7 @@ Future Scope
 - Advanced vibration analysis.
 - Multiple motor monitoring.
 - Automatic fault notifications.
+- 
 Project Images
 
 Hardware Prototype
