@@ -86,12 +86,12 @@ Future Scope
 - Multiple motor monitoring.
 - Automatic fault notifications.
 
-Project Images
+## Project Images
 
-Hardware Prototype
+### Hardware Prototype
 
-"Hardware Prototype" (Images/Hardware%20Prototype.jpg.jpeg)
+![Hardware Prototype](./Images/Hardware%20Prototype.jpg.jpeg)
 
-Circuit Diagram
+### Circuit Diagram
 
-"Circuit Diagram" (Images/Circuit%20Diagram.png.png)
+![Circuit Diagram](./Images/Circuit%20Diagram.png.png)
