@@ -90,8 +90,8 @@ Project Images
 
 Hardware Prototype
 
-"Hardware Prototype" (Images/Hardware Prototype.jpg)
+"Hardware Prototype" (Images/Hardware%20Prototype.jpg)
 
 Circuit Diagram
 
-"Circuit Diagram" (Images/Circuit Diagram.png)
+"Circuit Diagram" (Images/Circuit%20Diagram.png)
